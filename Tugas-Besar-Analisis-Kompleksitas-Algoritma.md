@@ -166,8 +166,8 @@ plt.show()
 print(description)
 ```
 Output
-```python
 ![image](https://github.com/user-attachments/assets/b6e6efb8-8aa2-4ef4-8f70-7dcdabf217ee)
+```python
 Iterative Method:
 - Laundry: 0.000122 seconds
 - Cuci Sendiri: 0.000125 seconds
@@ -488,3 +488,6 @@ plt.show()
 ```
 Output
 ![image](https://github.com/user-attachments/assets/9c00728b-d1d5-45f0-9874-9e7b8e1fa1f6)
+
+![image](https://github.com/user-attachments/assets/0c788697-3e9a-4bc8-8d91-e7c95fa63353)
+

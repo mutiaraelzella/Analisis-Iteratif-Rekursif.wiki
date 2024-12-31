@@ -415,9 +415,8 @@ plt.grid(True)
 plt.show()
 ```
 Output
-```python
 ![image](https://github.com/user-attachments/assets/be8beeba-b3a3-4d8e-b4dd-fa448b7ed808)
-```
+
 
 ```python
 # Fungsi iteratif dan rekursif untuk menghitung total waktu
@@ -488,6 +487,4 @@ plt.grid(True)
 plt.show()
 ```
 Output
-```python
 ![image](https://github.com/user-attachments/assets/9c00728b-d1d5-45f0-9874-9e7b8e1fa1f6)
-```

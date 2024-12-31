@@ -12,7 +12,7 @@ df_laundry = pd.read_csv('/content/laundry.csv')
 df_cuci_sendiri
 ```
 Output
-```python
+
 -----------------------------------------------------------------
 |    Metode   | Biaya | Efisiensi Waktu | Frekuensi | Kapasitas |
 |---------------------------------------------------------------|
@@ -28,12 +28,12 @@ Output
 |Cuci Sendiri | 13303 |       118       |     3     |     7     |
 |Cuci Sendiri | 9052  |       110       |     5     |     4     |
 -----------------------------------------------------------------
-```
+
 ```python
 df_laundry
 ```
 Output
-```python
+
 -------------------------------------------------------------
 |  Metode | Biaya | Efisiensi Waktu | Frekuensi | Kapasitas |
 |-----------------------------------------------------------|
@@ -49,7 +49,7 @@ Output
 | Laundry | 35934 |        24       |     10    |     9     |
 | Laundry | 38803 |        38       |     9     |     7     |
 -------------------------------------------------------------
-```
+
 
 ```python
 # Define iterative and recursive functions for a computation (e.g., factorial)
@@ -207,7 +207,7 @@ else:
     print("Metode Cuci Sendiri lebih efisien waktu.")
 ```
 Output
-```python
+
 Analisis Biaya dan Waktu:
 Total Biaya Laundry: Rp2262730
 Total Biaya Cuci Sendiri: Rp1033073
@@ -217,7 +217,7 @@ Rata-rata Waktu Cuci Sendiri: 94.71 menit
 Rekomendasi Berdasarkan Efisiensi:
 Metode Cuci Sendiri lebih hemat biaya.
 Metode Laundry lebih efisien waktu.
-```
+
 
 ```python
 # Analisis Iteratif dan Rekursif
@@ -258,19 +258,6 @@ print(f"Rekursif Total Waktu Cuci Sendiri: {rekursif_waktu_cuci_sendiri} menit")
 
 ```
 Output
-```python
-
-_biaya_laundry = total_rekursif(laundry_data, "Biaya")
-rekursif_biaya_cuci_sendiri = total_rekursif(cuci_sendiri_data, "Biaya")
-rekursif_waktu_laundry = total_rekursif(laundry_data, "Efisiensi Waktu")
-rekursif_waktu_cuci_sendiri = total_rekursif(cuci_sendiri_data, "Efisiensi Waktu")
-
-# Menampilkan hasil analisis iteratif dan rekursif
-print("\nHasil Analisis Iteratif dan Rekursif:")
-print(f"Iteratif Total Biaya Laundry: Rp{iteratif_biaya_laundry}")
-print(f"Rekursif Total Biaya Laundry: Rp{rekursif_biaya_laundry}")
-print(f"Iteratif Total Biaya Cuci Sendiri: Rp{iteratif_biaya_cuci_sendiri}")
-
 
 Hasil Analisis Iteratif dan Rekursif:
 Iteratif Total Biaya Laundry: Rp2262730
@@ -281,7 +268,7 @@ Iteratif Total Waktu Laundry: 2938 menit
 Rekursif Total Waktu Laundry: 2938 menit
 Iteratif Total Waktu Cuci Sendiri: 7198 menit
 Rekursif Total Waktu Cuci Sendiri: 7198 menit
-```
+
 
 ```python
 # Function to calculate total cost iteratively
@@ -338,7 +325,7 @@ else:
     print("Biaya Cuci Sendiri dan Laundry sama (rekursif).")
 ```
 Output
-```python
+
 Total Biaya Cuci Sendiri (Iteratif): 1033073
 Total Biaya Laundry (Iteratif): 2262730
 Total Biaya Cuci Sendiri (Rekursif): 1033073
@@ -347,7 +334,7 @@ Total Biaya Laundry (Rekursif): 2262730
 Perbandingan Biaya:
 Cuci Sendiri lebih murah (Iteratif).
 Cuci Sendiri lebih murah (Rekursif).
-```
+
 
 ```python
 # Fungsi iteratif dan rekursif untuk menghitung total waktu

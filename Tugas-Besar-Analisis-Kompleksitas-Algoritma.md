@@ -12,7 +12,7 @@ df_laundry = pd.read_csv('/content/laundry.csv')
 df_cuci_sendiri
 ```
 Output
-
+```python
 -----------------------------------------------------------------
 |    Metode   | Biaya | Efisiensi Waktu | Frekuensi | Kapasitas |
 |---------------------------------------------------------------|
@@ -28,12 +28,12 @@ Output
 |Cuci Sendiri | 13303 |       118       |     3     |     7     |
 |Cuci Sendiri | 9052  |       110       |     5     |     4     |
 -----------------------------------------------------------------
-
+```
 ```python
 df_laundry
 ```
 Output
-
+```python
 -------------------------------------------------------------
 |  Metode | Biaya | Efisiensi Waktu | Frekuensi | Kapasitas |
 |-----------------------------------------------------------|
@@ -49,7 +49,7 @@ Output
 | Laundry | 35934 |        24       |     10    |     9     |
 | Laundry | 38803 |        38       |     9     |     7     |
 -------------------------------------------------------------
-
+```
 
 ```python
 # Define iterative and recursive functions for a computation (e.g., factorial)

@@ -128,8 +128,8 @@ plt.show()
 print(description)
 ```
 Output
-```python
 ![image](https://github.com/user-attachments/assets/019ae316-3c08-4f17-91a1-71d961db81e1)
+
 Iterative Method:
 - Laundry: 0.000122 seconds
 - Cuci Sendiri: 0.000125 seconds
@@ -137,7 +137,6 @@ Iterative Method:
 Recursive Method:
 - Laundry: 0.000293 seconds
 - Cuci Sendiri: 0.000195 seconds
-```
 
 ```python
 # Plot the results
@@ -167,7 +166,7 @@ print(description)
 ```
 Output
 ![image](https://github.com/user-attachments/assets/b6e6efb8-8aa2-4ef4-8f70-7dcdabf217ee)
-```python
+
 Iterative Method:
 - Laundry: 0.000122 seconds
 - Cuci Sendiri: 0.000125 seconds
@@ -175,7 +174,7 @@ Iterative Method:
 Recursive Method:
 - Laundry: 0.000293 seconds
 - Cuci Sendiri: 0.000195 seconds
-```
+
 
 ```python
 # Memisahkan data berdasarkan metode
